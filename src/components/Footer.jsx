@@ -2,7 +2,7 @@
 import React from "react";
 import { FiPhone, FiMail, FiInstagram, FiFacebook, FiTwitter, FiYoutube, FiLinkedin
 } from "react-icons/fi";
-import { FaPinterestP, FaWhatsapp } from "react-icons/fa";
+import { FaPinterestP } from "react-icons/fa";
 import "./Footer.css";
 
 const NAV_LINKS = [
