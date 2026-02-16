@@ -6,13 +6,13 @@ import { FaPinterestP } from "react-icons/fa";
 import "./Footer.css";
 
 const NAV_LINKS = [
-  { name: "Home", href: "#home" },
-  { name: "About Us", href: "#about" },
-  { name: "Products", href: "#products" },
-  { name: "EPC Projects", href: "#ecp" },
-  { name: "Services", href: "#services" },
-  { name: "Blog", href: "#blog" },
-  { name: "Contact Us", href: "#contact" }
+    { name: "Home", href: "#home" },
+    { name: "About Us", href: "#about" },
+    { name: "Products", href: "#products" },
+    { name: "EPC Projects", href: "#ecp" },
+    { name: "Services", href: "#services" },
+    { name: "Blog", href: "#blog" },
+    { name: "Contact Us", href: "#contact" }
 ];
 
 const Footer = () => {
