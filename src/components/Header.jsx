@@ -13,11 +13,11 @@ const Header = () => {
         <ul className="menu">
           <li><Link to="/">Home</Link></li>
           <li className="dropdown">
-              <span>About Us</span>
+              <span> About Us </span>
 
               <ul className="dropdown-menu">
                 <li>
-                  <Link to="/about">About</Link>
+                  <Link to="/about"> About </Link>
                 </li>
 
                 <li>
@@ -28,99 +28,99 @@ const Header = () => {
 
                 {/* Facilities Submenu */}
                 <li className="submenu">
-                  <span>Facilities ▸</span>
+                  <span> Facilities ▸ </span>
                   <ul className="submenu-menu">
-                    <li><Link to="/facilities/unit1">Unit I</Link></li>
-                    <li><Link to="/facilities/unit2">Unit II</Link></li>
-                    <li><Link to="/facilities/unit3">Unit III</Link></li>
+                    <li><Link to="/facilities/unit1"> Unit I </Link></li>
+                    <li><Link to="/facilities/unit2"> Unit II </Link></li>
+                    <li><Link to="/facilities/unit3"> Unit III </Link></li>
                   </ul>
                 </li>
 
                 {/* Meet Our Team Submenu */}
                 <li className="submenu">
-                  <span>Meet Our Team ▸</span>
+                  <span> Meet Our Team ▸ </span>
                   <ul className="submenu-menu">
-                    <li><Link to="/team/varsha-nawale">Varsha Nawale</Link></li>
-                    <li><Link to="/team/kishor-nawale">Kishor Nawale</Link></li>
-                    <li><Link to="/team/somnath-nawale">Somnath Nawale</Link></li>
+                    <li><Link to="/team/varsha-nawale"> Varsha Nawale </Link></li>
+                    <li><Link to="/team/kishor-nawale"> Kishor Nawale </Link></li>
+                    <li><Link to="/team/somnath-nawale"> Somnath Nawale </Link></li>
                   </ul>
                 </li>
               </ul>
             </li>
           {/* Products Dropdown */}
           <li className="dropdown">
-            <span>Products</span>
+            <span> Products </span>
 
             <ul className="dropdown-menu">
 
               {/* Chemical Processing Equipment */}
               <li className="submenu">
-                <span>Chemical Processing Equipment ▸</span>
+                <span> Chemical Processing Equipment ▸ </span>
                 <ul className="submenu-menu">
-                  <li><Link to="/products/cryogenic-reactor">Cryogenic Reactor</Link></li>
-                  <li><Link to="/products/high-pressure-reactor">High Pressure Reactor</Link></li>
-                  <li><Link to="/products/stainless-steel-reactor">Stainless Steel Reactor</Link></li>
-                  <li><Link to="/products/chemical-storage-tank">Chemical Storage Tank</Link></li>
-                  <li><Link to="/products/condenser">Condenser Manufacturer In India</Link></li>
-                  <li><Link to="/products/distillation-column">Distillation Column</Link></li>
-                  <li><Link to="/products/chemical-receiver-tank">Chemical Receiver Tank</Link></li>
-                  <li><Link to="/products/centrifuge">Centrifuge</Link></li>
-                  <li><Link to="/products/atmospheric-tray-dryer">Atmospheric Tray Dryer</Link></li>
-                  <li><Link to="/products/vacuum-tray-dryer">Vacuum Tray Dryer</Link></li>
+                  <li><Link to="/products/cryogenic-reactor"> Cryogenic Reactor </Link></li>
+                  <li><Link to="/products/high-pressure-reactor"> High Pressure Reactor </Link></li>
+                  <li><Link to="/products/stainless-steel-reactor"> Stainless Steel Reactor </Link></li>
+                  <li><Link to="/products/chemical-storage-tank"> Chemical Storage Tank </Link></li>
+                  <li><Link to="/products/condenser-manufacturer-in-india"> Condenser Manufacturer In India </Link></li>
+                  <li><Link to="/products/distillation-column"> Distillation Column </Link></li>
+                  <li><Link to="/products/chemical-receiver-tank"> Chemical Receiver Tank </Link></li>
+                  <li><Link to="/products/centrifuge"> Centrifuge </Link></li>
+                  <li><Link to="/products/atmospheric-tray-dryer"> Atmospheric Tray Dryer </Link></li>
+                  <li><Link to="/products/vacuum-tray-dryer"> Vacuum Tray Dryer </Link></li>
                 </ul>
               </li>
 
               {/* Material Handling Equipment */}
               <li className="submenu">
-                <span>Material Handling Equipment ▸</span>
+                <span> Material Handling Equipment ▸ </span>
                 <ul className="submenu-menu">
-                  <li><Link to="/products/belt-conveyor">Belt Conveyor Manufacturers</Link></li>
-                  <li><Link to="/products/screw-conveyor">Screw Conveyor</Link></li>
-                  <li><Link to="/products/elevator">Elevator</Link></li>
-                  <li><Link to="/products/rigid-silos">Rigid Silos</Link></li>
+                  <li><Link to="/products/belt-conveyor" > Belt Conveyor Manufacturers </Link></li>
+                  <li><Link to="/products/screw-conveyor"> Screw Conveyor </Link></li>
+                  <li><Link to="/products/elevator"> Elevator </Link></li>
+                  <li><Link to="/products/rigid-silos"> Rigid Silos </Link></li>
                 </ul>
               </li>
 
               {/* Heating and Cooling System */}
               <li className="submenu">
-                <span>Heating And Cooling System ▸</span>
+                <span> Heating And Cooling System ▸ </span>
                 <ul className="submenu-menu">
-                  <li><Link to="/products/heat-exchanger">Heat Exchange Manufacturer</Link></li>
-                  <li><Link to="/products/hot-air-oven">Hot Air Oven</Link></li>
-                  <li><Link to="/products/quench-tank">Quench Tank</Link></li>
-                  <li><Link to="/products/steam-radiators">Steam Radiators</Link></li>
+                  <li><Link to="/products/heat-exchanger"> Heat Exchange Manufacturer </Link></li>
+                  <li><Link to="/products/hot-air-oven"> Hot Air Oven </Link></li>
+                  <li><Link to="/products/quench-tank"> Quench Tank </Link></li>
+                  <li><Link to="/products/steam-radiators"> Steam Radiators </Link></li>
                 </ul>
               </li>
 
               {/* Power Granulation Equipment */}
               <li className="submenu">
-                <span>Power Granulation Equipment ▸</span>
+                <span> Power Granulation Equipment ▸ </span>
                 <ul className="submenu-menu">
-                  <li><Link to="/products/roll-compactor-machine">Roll Compactor Machine</Link></li>
-                  <li><Link to="/products/granulator-machine">Granulator Machine</Link></li>
+                  <li><Link to="/products/roll-compactor-machine"> Roll Compactor Machine </Link></li>
+                  <li><Link to="/products/granulator-machine"> Granulator Machine </Link></li>
                 </ul>
               </li>
 
               {/* Liquid & Powder Mixing Equipment */}
               <li className="submenu">
-                <span>Liquid, Powder Mixing Equipment ▸</span>
+                <span> Liquid, Powder Mixing Equipment ▸ </span>
                 <ul className="submenu-menu">
-                  <li><Link to="/products/high-speed-mixer">High Speed Mixer</Link></li>
-                  <li><Link to="/products/nauta-dryer">Nauta Dryer</Link></li>
-                  <li><Link to="/products/bottom-side-entry-mixer">Bottom Side Entry Mixer</Link></li>
-                  <li><Link to="/products/single-shaft-mixer">Single Shaft Mixer</Link></li>
-                  <li><Link to="/products/twin-shaft-mixer">Twin Shaft Mixer</Link></li>
-                  <li><Link to="/products/pbt-mixer">PBT Mixer</Link></li>
+                  <li><Link to="/products/high-speed-mixer"> High Speed Mixer </Link></li>
+                  <li><Link to="/products/nauta-dryer"> Nauta Dryer </Link></li>
+                  <li><Link to="/products/bottom-side-entry-mixer"> Bottom Side Entry Mixer </Link></li>
+                  <li><Link to="/products/single-shaft-mixer"> Single Shaft Mixer </Link></li>
+                  <li><Link to="/products/twin-shaft-mixer"> Twin Shaft Mixer </Link></li>
+                  <li><Link to="/products/pbt-mixer"> PBT Mixer </Link></li>
                 </ul>
               </li>
 
               {/* Blender */}
               <li className="submenu">
-                <span>Blender ▸</span>
+                <span> Blender ▸ </span>
                 <ul className="submenu-menu">
-                  <li><Link to="/products/ribbon-blender-machine">Ribbon Blender Machine</Link></li>
-                  <li><Link to="/products/double-cone-blender">Double Cone Blender</Link></li>
-                  <li><Link to="/products/paddle-blenders">Paddle Blenders</Link></li>
+                  <li><Link to="/products/ribbon-blender-machine"> Ribbon Blender Machine </Link></li>
+                  <li><Link to="/products/double-cone-blender"> Double Cone Blender </Link></li>
+                  <li><Link to="/products/paddle-blenders"> Paddle Blenders </Link></li>
                 </ul>
               </li>
 

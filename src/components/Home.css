@@ -7,11 +7,63 @@
   font-weight: bold;
 }
 
+/* Remove default body space */
+body {
+  margin: 0;
+}
 
+/* Full section without bottom gap */
 .home-section {
   width: 100%;
   background-color: skyblue;
-  padding: 60px 0;
+  margin: 0;
+  padding: 0;
+}
+
+/* Remove slick spacing */
+.slick-slider,
+.slick-list,
+.slick-track {
+  margin: 0;
+  padding: 0;
+}
+
+/* Slide container */
+.slide {
+  margin: 0;
+  padding: 0;
+}
+
+/* Content layout */
+.slide-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+}
+
+/* Remove default heading & list margin */
+.slide-text h2,
+.slide-text ul {
+  margin-bottom: 0;
+}
+
+/* Remove slick default bottom margin */
+.slick-slider {
+  margin-bottom: 0 !important;
+}
+
+.slide-content {
+  max-width: 1200px;
+  margin: 0 auto;   /* center without adding bottom gap */
+  padding: 0;
+}
+
+.slick-dots {
+  bottom: 10px;  /* adjust if needed */
 }
 
 /* slick fix */
@@ -26,8 +78,8 @@
 
 .slide-content {
   max-width: 800px;
-  margin: auto;
-  padding: 0 20px;
+  margin: 0;
+  padding: 0;
   display: flex;
   align-items: center;
   justify-content: space-between;

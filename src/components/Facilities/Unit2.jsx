@@ -33,7 +33,7 @@ const Unit2 = () => {
         <img src="/Images/delivers Excellent engineering equipment.png" alt="Engineering Equipment"className="box-image"/>
         </div>
         <div className="text-right">
-          <h2>Unit 2 delivers Excellent engineering equipment</h2>
+          <h2 className="blue-heading">Unit 2 delivers Excellent engineering equipment</h2>
           <p>
             Unit 2 delivers top-notch engineering and material-handling equipment. Our product range includes cryogenic reactors, 
             high-pressure reactors, roll compactors, bio-fermenters, heat exchangers, twin shaft mixers, high-speed mixers, and 
@@ -49,7 +49,7 @@ const Unit2 = () => {
       {/* Section 2 */}
       <div className="section">
         <div className="text-left">
-          <h2>Our Workforce at Unit 2</h2>
+          <h2 className="blue-heading">Our Workforce at Unit 2</h2>
           <p>
             This unit’s team is a dedicated team that plays an important role in the growth of our company. Unit 2’s production
              crew is ahead of production. We guarantee a smooth production process while meeting quality standards and delivery
@@ -71,7 +71,7 @@ const Unit2 = () => {
         <img src="/Images/WeldingMachineUnit2.png" alt="Welding Machine Unit 2" className="box-image"/>
         </div>
          <div className="text-right">
-          <h2>Welding Machine In Unit-2</h2>
+          <h2 className="blue-heading">Welding Machine In Unit-2</h2>
           <p>
             Our welding functions are powered by top-quality machines which include 12 units of COSMOS Mogra, 4 units of WARP,
              and 1 unit of ADOR, all with 400 Amp and inverter-based technology. The COSMOS Mogra is known for its reliability
@@ -89,7 +89,7 @@ const Unit2 = () => {
       {/* Section 4 */}
       <div className="section">
         <div className="text-left">
-          <h2>Our Strength</h2>
+          <h2 className="blue-heading">Our Strength</h2>
           <p>
             At Padmatech Industries, our greatest strength lies in our dedicated and skilled workforce. Our employees are the
              driving force behind our success, bringing their expertise, passion, and commitment to every project. They are not

@@ -56,7 +56,7 @@ const Unit1 = () => {
       {/* SECTION 2 */}
       <div className="section">
         <div className="text-left">
-          <h2>Our Expertise</h2>
+          <h2 className="blue-heading">Our Expertise</h2>
           <p>
             Padmatech Industries is a leader in the Engineering Supply, Manufacturing & Service Provider Company for Chemical, 
             Pharma, Food, Oil & Gas, Distillery, Textile, Paper & Pulp, Paint, Brewery, Polymer, and all types of bulk handling
@@ -79,7 +79,7 @@ const Unit1 = () => {
       {/* SECTION 3 */}
       <div className="section reverse">
         <div className="text-left">
-          <h2>Laser Cutting Machine In Unit -1</h2>
+          <h2 className="blue-heading">Laser Cutting Machine In Unit -1</h2>
           <p>
             Unit I of Padmatech Industries is pivotal in providing state-of-the-art laser cutting services, a cornerstone of our
              advanced manufacturing capabilities. Equipped with high-precision laser cutting machinery, this unit delivers
@@ -94,7 +94,7 @@ const Unit1 = () => {
       {/* SECTION 4 */}
       <div className="section">
         <div className="text-left">
-          <h2>Our Workforce Unit -1</h2>
+          <h2 className="blue-heading">Our Workforce Unit -1</h2>
           <p>
             At Padmatech, our most important asset is our skilled team. Comprising a diverse group of professionals, our staff 
             brings together experience, expertise, and a shared commitment to their work.

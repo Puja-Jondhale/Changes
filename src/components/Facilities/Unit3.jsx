@@ -13,6 +13,21 @@ const Unit3 = () => {
     "/Images/Unit-lll-4.png",
     "/Images/Unit-lll-5.jpg",
   ];
+  const settings = {
+    dots: true,
+    infinite: true,
+    speed: 600,
+    slidesToShow: 3,
+    slidesToScroll: 1,
+    autoplay: true,
+    autoplaySpeed: 4000,
+    arrows: true,
+    responsive: [
+      { breakpoint: 1024, settings: { slidesToShow: 2 } },
+      { breakpoint: 768, settings: { slidesToShow: 1 } }
+    ]
+  };
+
 
   return (
     <div className="unit3-container">
@@ -40,7 +55,7 @@ const Unit3 = () => {
       {/* Section 2 */}
       <div className="section">
             <div className="text-left">
-                <h2>Advanced EPC Project Manufacturing in Unit-3</h2>
+                <h2 className="blue-heading">Advanced EPC Project Manufacturing in Unit-3</h2>
                     <p>
                         At Unit 3, we specialize in EPC (Engineering, Procurement, and Construction) projects and manufacturing stainless steel process equipment. Our capabilities include MEE (Multiple Effect Evaporation) plants, ZLDS (Zero Liquid Discharge Systems) plants, bio-tech, and skid-mounted systems. These require accuracy, expertise, and advanced technology, all of which are available at Unit 3.
                      </p>
@@ -58,7 +73,7 @@ const Unit3 = () => {
             <img src="/Images/Precision Welding.png" alt="Precision Welding" className="box-image" />
         </div>
         <div className="text-right">
-          <h2>Precision Welding</h2>
+          <h2 className="blue-heading">Precision Welding</h2>
           <p>
             To support our manufacturing processes, we have installed a 15-ton overhead crane, Sr. No. 1239, manufactured by Endurance, with a span of 23 meters and a bay length of 53 meters. This crane allows us to handle heavy components with ease and ensures the smooth flow of materials across the facility. Our welding capabilities are bolstered by six 400 Amp welding machines, all equipped with TIG torches, manufactured by Memco. These machines are essential for high-precision welding tasks required in our projects.
           </p>
@@ -68,7 +83,7 @@ const Unit3 = () => {
       {/* Section 4 */}
       <div className="section ">
         <div className="text-left">
-          <h2>Cutting-Edge Machinery</h2>
+          <h2 className="blue-heading">Cutting-Edge Machinery</h2>
           <p>
             In addition to welding machines, Unit 3 is equipped with a variety of tools and machinery that enhance our production capabilities. We have a rolling machine for shaping and forming metal, a 7” angle grinder by DEWOLT for cutting and grinding tasks, and a 7” sander by KPT for surface finishing. Our facility also includes 15 units of 4” angle grinders, 5 polishing trolleys for achieving high-quality finishes, and 4 hydraulic pumps for various hydraulic applications. Furthermore, we have a state-of-the-art CNC plasma machine, which allows us to perform precise cutting tasks with high efficiency.
           </p>
@@ -80,33 +95,21 @@ const Unit3 = () => {
 
       {/* Section 5 Center Text */}
       <div className="center-section">
-        <h2>Commitment to Excellence</h2>
+        <h2 className="blue-heading">Commitment to Excellence</h2>
         <p>
           Unit 3 of Padmatech Industries is a powerhouse of production and innovation. With advanced equipment, a spacious layout, and a focus on sustainability, this unit exemplifies our dedication to excellence in manufacturing. The combination of cutting-edge technology and expert craftsmanship ensures that we continue to meet and exceed the expectations of our clients across various sectors.
         </p>
       </div>
           </div>
-              {/* Slider Section */}
-            <div className="slider-container">
-                <Slider
-                dots={true}
-                infinite={true}
-                slidesToShow={3}
-                slidesToScroll={1}
-                autoplay={true}
-                autoplaySpeed={2000}
-                responsive={[
-                    { breakpoint: 1024, settings: { slidesToShow: 2 } },
-                    { breakpoint: 768, settings: { slidesToShow: 1 } },
-                ]}
-                >
-                {sliderImages.map((img, index) => (
-                    <div key={index}>
-                    <img src={img} alt={`Slider ${index + 1}`} className="box-image"/>
+              <div className="slider-container">
+                <Slider {...settings}>
+                  {sliderImages.map((img, index) => (
+                    <div key={index} className="slider-box">
+                      <img src={img} alt={`Slide ${index + 1}`} />
                     </div>
-                ))}
-        </Slider>
-      </div>
+                  ))}
+                </Slider>
+              </div>
 
          </div>
   );

@@ -47,27 +47,45 @@
 .menu > li > a,
 .menu > li > span {
   text-decoration: none;
-  color: #1f2937;
-  font-size: 15px;
-  font-weight: 500;
+  color: #01050b;
+  font-size: 18px;
+  font-weight:lighter;
   cursor: pointer;
   transition: 0.3s ease;
 }
 
 .menu > li > a:hover,
 .menu > li > span:hover {
-  color: #0a5ed7;
+  color: #02070f;
 }
 
 /* ================= DROPDOWN ================= */
+.dropdown-menu,
+.submenu-menu {
+  list-style: none;   
+  padding: 0;         
+  margin: 0;         
+}
+
+.dropdown-menu li,
+.submenu-menu li {
+  list-style: none;   
+}
+
+.dropdown ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+
 .dropdown-menu {
   position: absolute;
   top: 120%;
   left: 0;
   min-width: 230px;
-  background: #ffffff;
+  background: #f2f1f5;
   border-radius: 6px;
-  padding: 10px 0;
   display: none;
   box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
   animation: fadeIn 0.3s ease;
@@ -87,14 +105,60 @@
   display: block;
   padding: 10px 18px;
   text-decoration: none;
-  color: #374151;
+  color: #090b0f;
   font-size: 14px;
   transition: 0.3s;
 }
 
 .dropdown-menu li a:hover {
-  background-color: #f3f4f6;
-  color: #0a5ed7;
+  background-color: #0856f2;
+  color: #0b0c0c;
+}
+
+.menu li .active-link {
+  background-color: rgb(30, 7, 239);
+}
+
+.menu a {
+  padding: 6px 12px;
+  transition: 0.3s;
+}
+.menu li:hover {
+  background-color: rgb(225, 225, 235);
+}
+
+
+.dropdown-menu li:hover {
+  background-color: blue;
+}
+
+
+.submenu-menu li:hover {
+  background-color: blue;
+}
+
+
+.menu li,
+.dropdown-menu li,
+.submenu-menu li {
+  transition: background-color 0.3s ease;
+}
+.blue-hover:hover {
+  background-color: blue;
+}
+.dropdown-menu li:hover,
+.submenu-menu li:hover {
+  background-color: #007bff;
+}
+
+
+.menu a:hover {
+  background-color: #e0f4ff;
+}
+
+.active-link {
+  background-color: skyblue;
+  font-weight: 600;
 }
 
 /* ================= SUBMENU ================= */
@@ -111,7 +175,7 @@
   border-radius: 6px;
   padding: 10px 0;
   display: none;
-  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+  box-shadow: 0 8px 20px rgba(61, 17, 234, 0.08);
 }
 
 .submenu:hover .submenu-menu {
