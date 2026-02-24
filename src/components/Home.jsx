@@ -11,7 +11,7 @@ const slides = [
     features: [
       "Leading Microbrewery Equipment manufacturer and Supplier",
       "Microbrewery plants Range - 1 HL to 50 HL",
-      "Top quality equipments",
+      "Top quality equipment",
       "Durable, heavy duty design"
     ],
     image: "/Images/micro.png"
@@ -19,7 +19,7 @@ const slides = [
   {
     title: "Bio-Fermentation for Turnkey Projects",
     features: [
-      "We manufacture and take care of all hygienic designs",
+      "Hygienic design compliance",
       "Capacity - 5 ltr to 200,000 ltr",
       "Material of Construction - SS 304, SS 316",
       "Fully Integrated Bioprocess suite"
@@ -30,7 +30,7 @@ const slides = [
     title: "Polyol Blending System For Turnkey Projects",
     features: [
       "Auto batch blending system for polyol and additives",
-      "Control Cabinet with modern PLC and operator-friendly functions",
+      "PLC-based control cabinet with operator-friendly functions",
       "High accuracy weighing cells and flow meters",
       "Ultrasonic and magnetic level control system"
     ],
@@ -47,7 +47,6 @@ const slides = [
     image: "/Images/process.png"
   }
 ];
-
 
 const Home = () => {
   const settings = {
@@ -68,11 +67,11 @@ const Home = () => {
         {slides.map((slide, index) => (
           <div key={index} className="slide">
             <div className="slide-content">
-
+              
               {/* LEFT CONTENT */}
               <div className="slide-text">
-                <h2>{slide.title}</h2>
-                <ul>
+                <h2 className="animate-top-bottom">{slide.title}</h2>
+                <ul className="animate-top-bottom">
                   {slide.features.map((feature, i) => (
                     <li key={i}>{feature}</li>
                   ))}

@@ -74,7 +74,7 @@ const Header = () => {
               <li className="submenu">
                 <span> Material Handling Equipment ▸ </span>
                 <ul className="submenu-menu">
-                  <li><Link to="/products/belt-conveyor" > Belt Conveyor Manufacturers </Link></li>
+                  <li><Link to="/products/belt-conveyor-manufacturers" > Belt Conveyor Manufacturers </Link></li>
                   <li><Link to="/products/screw-conveyor"> Screw Conveyor </Link></li>
                   <li><Link to="/products/elevator"> Elevator </Link></li>
                   <li><Link to="/products/rigid-silos"> Rigid Silos </Link></li>

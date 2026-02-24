@@ -27,6 +27,11 @@ import ChemicalReceiverTank from "./components/ChemicalProcessingEquipment/Chemi
 import Centrifuge from "./components/ChemicalProcessingEquipment/Centrifuge";
 import AtmosphericTrayDryer from "./components/ChemicalProcessingEquipment/AtmosphericTrayDryer";
 import VacuumTrayDryer from "./components/ChemicalProcessingEquipment/VacuumTrayDryer";
+import BeltConveyorManufacturers from "./components/MaterialHandlingEquipment/BeltConveyorManufacturers";
+import ScrewConveyor from "./components/MaterialHandlingEquipment/ScrewConveyor";
+import Elevator from "./components/MaterialHandlingEquipment/Elevator";
+import RigidSilos from "./components/MaterialHandlingEquipment/RigidSilos";
+
 import "./App.css";
 
 function App() {
@@ -65,11 +70,16 @@ function App() {
         <Route path="/products/stainless-steel-reactor" element={<StainlessSteelReactor />} />
         <Route path="/products/chemical-storage-tank" element={<ChemicalStorageTank/>}/>
         <Route path="/products/condenser-manufacturer-in-india" element={<CondenserManufacturerInIndia/>}/>
-       <Route path="/products/distillation-column" element={<DistillationColumn/>}/>
-       <Route path="/products/chemical-receiver-tank" element={<ChemicalReceiverTank/>}/>
-       <Route path="/products/centrifuge" element={<Centrifuge/>}/>
-      <Route path="/products/atmospheric-tray-dryer" element={<AtmosphericTrayDryer/>}/>
-      <Route path="/products/vacuum-tray-dryer" element={<VacuumTrayDryer/>}/>  
+        <Route path="/products/distillation-column" element={<DistillationColumn/>}/>
+        <Route path="/products/chemical-receiver-tank" element={<ChemicalReceiverTank/>}/>
+        <Route path="/products/centrifuge" element={<Centrifuge/>}/>
+        <Route path="/products/atmospheric-tray-dryer" element={<AtmosphericTrayDryer/>}/>
+        <Route path="/products/vacuum-tray-dryer" element={<VacuumTrayDryer/>}/>  
+
+        <Route path="/products/belt-conveyor-manufacturers" element={<BeltConveyorManufacturers/>}/>   
+        <Route path="/products/screw-conveyor" element={<ScrewConveyor/>}/>
+        <Route path="/products/elevator" element={<Elevator/>}/>
+        <Route path="/products/rigid-silos" element={<RigidSilos/>}/>  
       </Routes>
 
       <Footer />

@@ -1,0 +1,166 @@
+.belt-section {
+  font-family: "Roboto", sans-serif;
+  color: #333;
+  line-height: 1.6;
+  max-width: 1200px;
+  margin: auto;
+  padding: 20px;
+}
+
+.belt-heading {
+  text-align: center;
+  color: #004aad;
+  font-size: 2.5rem;
+  margin-bottom: 40px;
+}
+
+.blue-heading {
+  color: #004aad;
+  font-size: 1.8rem;
+  margin-bottom: 15px;
+}
+
+.section-1, .section-3 {
+  display: flex;
+  gap: 30px;
+  margin-bottom: 50px;
+  flex-wrap: wrap;
+}
+
+.section-1-left {
+  flex: 1;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.section-1-left img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: transform 0.3s;
+}
+
+.section-1-left img:hover {
+  transform: scale(1.05);
+}
+
+.section-1-right, .section-3-left {
+  flex: 2;
+  min-width: 300px;
+}
+
+.section-3-right video {
+  width: 100%;
+  max-width: 500px;
+  border-radius: 8px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+.section-2, .section-center-text {
+  text-align: center;
+  margin: 50px 0;
+}
+
+.conveyor-list {
+  list-style: none;
+  padding: 0;
+  margin: 20px 0;
+}
+
+.conveyor-list li {
+  margin-bottom: 10px;
+  padding-left: 25px;
+  position: relative;
+  text-align: left;
+}
+
+.conveyor-list li::before {
+  content: "✔";
+  position: absolute;
+  left: 0;
+  color: #004aad;
+  font-weight: bold;
+}
+
+.image-modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.8);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 100;
+}
+
+.image-modal img {
+  max-width: 80%;
+  max-height: 80%;
+  border-radius: 10px;
+}
+
+.tabs-section {
+  margin: 50px 0;
+  text-align: center;
+}
+
+.tab-buttons button {
+  background: #004aad;
+  color: #fff;
+  border: none;
+  padding: 12px 25px;
+  margin: 0 5px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.tab-buttons button.active, .tab-buttons button:hover {
+  background: #003080;
+}
+
+.feature-box-center {
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+.feature-box {
+  background: #f4f6fb;
+  padding: 20px 30px;
+  border-radius: 10px;
+  max-width: 600px;
+  width: 100%;
+}
+
+.feature-item {
+  display: flex;
+  align-items: center;
+  margin-bottom: 15px;
+  font-size: 1rem;
+}
+
+.feature-item .tick {
+  color: #004aad;
+  margin-right: 10px;
+  font-weight: bold;
+}
+
+@media (max-width: 768px) {
+  .section-1, .section-3 {
+    flex-direction: column;
+  }
+
+  .section-1-left, .section-3-right {
+    width: 100%;
+  }
+
+  .section-1-left img {
+    height: 180px;
+  }
+}

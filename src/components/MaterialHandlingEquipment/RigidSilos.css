@@ -1,0 +1,130 @@
+/* ============================= */
+/* MAIN SECTION STYLE */
+/* ============================= */
+
+.rigid-section {
+  font-family: 'Times New Roman', Times, serif;
+  color: #333;
+  line-height: 1.8;
+  max-width: 1200px;
+  margin: auto;
+  padding: 40px 20px;
+}
+
+/* MAIN HEADING */
+.rigid-heading {
+  text-align: center;
+  color: #004aad;
+  font-size: 2.8rem;
+  margin-bottom: 60px;
+  font-family: "Times New Roman", Times, serif;
+  font-weight: bold;
+}
+
+/* ============================= */
+/* SECTION 1 (Image + Text) */
+/* ============================= */
+
+.section-1 {
+  display: flex;
+  align-items: flex-start;
+  gap: 50px;
+  margin-bottom: 80px;
+}
+
+/* LEFT SIDE IMAGE GRID */
+.section-1-left {
+  flex: 1;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.section-1-left img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: transform 0.3s;
+}
+
+.section-1-left img:hover {
+  transform: scale(1.05);
+}
+/* RIGHT SIDE TEXT */
+.section-1-right {
+  flex: 1;
+  font-family: "Times New Roman", Times, serif;
+}
+
+.section-1-right p {
+  margin-bottom: 18px;
+  font-size: 17px;
+}
+
+/* ============================= */
+/* TYPES SECTION CENTERED */
+/* ============================= */
+
+.rigid-types {
+  max-width: 950px;
+  margin: 0 auto 80px auto;
+  text-align: left;
+  font-family: "Times New Roman", Times, serif;
+}
+
+.rigid-types h2 {
+  margin-bottom: 30px;
+}
+
+.rigid-types h3 {
+  margin-top: 35px;
+  color: #004aad;
+  font-weight: bold;
+  font-family: 'Times New Roman', Times, serif;
+}
+
+.rigid-types p {
+  margin-top: 10px;
+  text-align: justify;
+}
+
+/* ============================= */
+/* FEATURES & OTHER SECTIONS */
+/* ============================= */
+
+.rigid-features,
+.rigid-applications,
+.rigid-conclusion {
+  max-width: 950px;
+  margin: 0 auto 80px auto;
+  font-family: "Times New Roman", Times, serif;
+}
+
+.blue-heading {
+  color: #004aad;
+  font-size: 1.9rem;
+  margin-bottom: 20px;
+  font-weight: bold;
+}
+
+/* ============================= */
+/* RESPONSIVE DESIGN */
+/* ============================= */
+
+@media (max-width: 992px) {
+  .section-1 {
+    flex-direction: column;
+  }
+
+  .section-1-left {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .section-1-left {
+    grid-template-columns: 1fr;
+  }
+}
